@@ -1,0 +1,44 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# API Go
+api/.env
+api/*.exe
+api/*.exe~
+api/tmp/
+
+# Laravel dependencies and generated files
+web/vendor/
+web/node_modules/
+web/public/build/
+web/public/hot/
+web/public/storage/
+web/storage/app/private/*
+web/storage/app/public/*
+web/storage/framework/cache/*
+web/storage/framework/sessions/*
+web/storage/framework/testing/*
+web/storage/framework/views/*
+web/storage/logs/*
+web/bootstrap/cache/*
+web/.phpunit.cache/
+web/.phpunit.result.cache
+web/auth.json
+
+# Editors and operating systems
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+.phpactor.json
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
